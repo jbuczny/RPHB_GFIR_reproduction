@@ -1,0 +1,90 @@
+## base R version 4.6.1 (2026-06-24)
+R Core Team (2026). _R: A Language and Environment for
+Statistical Computing_. R Foundation for Statistical
+Computing, Vienna, Austria. doi:10.32614/R.manuals
+<https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+## here 1.0.2
+Müller K (2025). _here: A Simpler Way to Find Your
+Files_. R package version 1.0.2,
+<https://here.r-lib.org/>.
+
+## jsonlite 2.0.0
+Ooms J (2014). “The jsonlite Package: A Practical and
+Consistent Mapping Between JSON Data and R Objects.”
+_arXiv:1403.2805 [stat.CO]_.
+<https://arxiv.org/abs/1403.2805>.
+
+## robustbase 0.99.7
+Maechler M, Rousseeuw P, Croux C, Todorov V, Ruckstuhl
+A, Salibian-Barrera M, Verbeke T, Koller M, Conceicao
+EL, Anna di Palma M (2026). _robustbase: Basic Robust
+Statistics_. R package version 0.99-7,
+<http://robustbase.r-forge.r-project.org/>.
+Todorov V, Filzmoser P (2009). “An Object-Oriented
+Framework for Robust Multivariate Analysis.” _Journal of
+Statistical Software_, *32*(3), 1-47.
+<https://www.jstatsoft.org/article/view/v032i03/>.
+
+## VIM 7.3.1
+Kowarik A, Templ M (2016). “Imputation with the R
+Package VIM.” _Journal of Statistical Software_,
+*74*(7), 1-16. doi:10.18637/jss.v074.i07
+<https://doi.org/10.18637/jss.v074.i07>.
+
+## apaTables 2.0.8
+Stanley D (2021). _apaTables: Create American
+Psychological Association (APA) Style Tables_.
+doi:10.32614/CRAN.package.apaTables
+<https://doi.org/10.32614/CRAN.package.apaTables>. R
+package version 2.0.8,
+<https://CRAN.R-project.org/package=apaTables>.
+
+## ggplot2 4.0.3
+Wickham H (2016). _ggplot2: Elegant Graphics for Data
+Analysis_. Springer-Verlag New York. ISBN
+978-3-319-24277-4. <https://ggplot2.tidyverse.org>.
+
+## flextable 0.10.1
+Gohel D, Skintzos P (2026). _flextable: Functions for
+Tabular Reporting_. doi:10.32614/CRAN.package.flextable
+<https://doi.org/10.32614/CRAN.package.flextable>. R
+package version 0.10.1,
+<https://CRAN.R-project.org/package=flextable>.
+
+## officer 0.7.6
+Gohel D, Moog S, Heckmann M (2026). _officer:
+Manipulation of Microsoft Word and PowerPoint
+Documents_. doi:10.32614/CRAN.package.officer
+<https://doi.org/10.32614/CRAN.package.officer>. R
+package version 0.7.6,
+<https://CRAN.R-project.org/package=officer>.
+
+## effects 4.2.5
+Fox J, Weisberg S (2019). _An R Companion to Applied
+Regression_, 3rd edition. Sage, Thousand Oaks CA.
+<https://www.john-fox.ca/Companion/index.html>.
+Fox J, Weisberg S (2018). “Visualizing Fit and Lack of
+Fit in Complex Regression Models with Predictor Effect
+Plots and Partial Residuals.” _Journal of Statistical
+Software_, *87*(9), 1-27. doi:10.18637/jss.v087.i09
+<https://doi.org/10.18637/jss.v087.i09>.
+Fox J (2003). “Effect Displays in R for Generalised
+Linear Models.” _Journal of Statistical Software_,
+*8*(15), 1-27. doi:10.18637/jss.v008.i15
+<https://doi.org/10.18637/jss.v008.i15>.
+Fox J, Hong J (2009). “Effect Displays in R for
+Multinomial and Proportional-Odds Logit Models:
+Extensions to the effects Package.” _Journal of
+Statistical Software_, *32*(1), 1-24.
+doi:10.18637/jss.v032.i01
+<https://doi.org/10.18637/jss.v032.i01>.
+
+## ggeffects 2.3.2
+Lüdecke D (2018). “ggeffects: Tidy Data Frames of
+Marginal Effects from Regression Models.” _Journal of
+Open Source Software_, *3*(26), 772.
+doi:10.21105/joss.00772
+<https://doi.org/10.21105/joss.00772>.
+

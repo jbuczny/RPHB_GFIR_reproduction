@@ -1,0 +1,209 @@
+"source","item","published","reproduced","match"
+"Table A1 (counts)","Education: Sophomore","179","179",TRUE
+"Table A1 (counts)","Education: Junior","157","157",TRUE
+"Table A1 (counts)","Education: Senior","47","47",TRUE
+"Table A1 (counts)","Education: Freshman","13","13",TRUE
+"Table A1 (counts)","Education: Graduate/Professional Degree","1","1",TRUE
+"Table A1 (counts)","Education: Preferred to Not Answer","1","1",TRUE
+"Table A1 (counts)","Gender: Woman","265","265",TRUE
+"Table A1 (counts)","Gender: Man","117","117",TRUE
+"Table A1 (counts)","Gender: Prefer to self-describe","5","5",TRUE
+"Table A1 (counts)","Gender: Transgender","5","5",TRUE
+"Table A1 (counts)","Gender: Non-binary/third gender","4","4",TRUE
+"Table A1 (counts)","Gender: Prefer not to say","2","2",TRUE
+"Table A1 (counts)","Race/Ethnicity: White","277","277",TRUE
+"Table A1 (counts)","Race/Ethnicity: More than one","40","40",TRUE
+"Table A1 (counts)","Race/Ethnicity: Asian/Pacific Islander","30","30",TRUE
+"Table A1 (counts)","Race/Ethnicity: Hispanic/Latin(o/a/x)","28","28",TRUE
+"Table A1 (counts)","Race/Ethnicity: Black/African-American","15","15",TRUE
+"Table A1 (counts)","Race/Ethnicity: Other","6","6",TRUE
+"Table A1 (counts)","Race/Ethnicity: Native American/American Indian","2","2",TRUE
+"Table A1 (counts)","Political Affiliation: Somewhat Liberal","189","189",TRUE
+"Table A1 (counts)","Political Affiliation: Very Liberal","110","110",TRUE
+"Table A1 (counts)","Political Affiliation: Centrist","65","65",TRUE
+"Table A1 (counts)","Political Affiliation: Somewhat Conservative","24","24",TRUE
+"Table A1 (counts)","Political Affiliation: Very Conservative","7","7",TRUE
+"Table A1 (counts)","Political Affiliation: Preferred to Not Answer","3","3",TRUE
+"Table A1 (percent)","Education: Sophomore","45%","45%",TRUE
+"Table A1 (percent)","Education: Junior","40%","40%",TRUE
+"Table A1 (percent)","Education: Senior","12%","12%",TRUE
+"Table A1 (percent)","Education: Freshman","3.3%","3.3%",TRUE
+"Table A1 (percent)","Education: Graduate/Professional Degree","0.25%","0.3%",FALSE
+"Table A1 (percent)","Education: Preferred to Not Answer","0.25%","",FALSE
+"Table A1 (percent)","Gender: Woman","67%","67%",TRUE
+"Table A1 (percent)","Gender: Man","29%","29%",TRUE
+"Table A1 (percent)","Gender: Prefer to self-describe","1.3%","1.3%",TRUE
+"Table A1 (percent)","Gender: Transgender","1.3%","1.3%",TRUE
+"Table A1 (percent)","Gender: Non-binary/third gender","1.0%","1.0%",TRUE
+"Table A1 (percent)","Gender: Prefer not to say","0.5%","0.5%",TRUE
+"Table A1 (percent)","Race/Ethnicity: White","70%","70%",TRUE
+"Table A1 (percent)","Race/Ethnicity: More than one","10%","10%",TRUE
+"Table A1 (percent)","Race/Ethnicity: Asian/Pacific Islander","7.5%","7.5%",TRUE
+"Table A1 (percent)","Race/Ethnicity: Hispanic/Latin(o/a/x)","7.0%","7.0%",TRUE
+"Table A1 (percent)","Race/Ethnicity: Black/African-American","3.8%","3.8%",TRUE
+"Table A1 (percent)","Race/Ethnicity: Other","1.5%","1.5%",TRUE
+"Table A1 (percent)","Race/Ethnicity: Native American/American Indian","0.5%","0.5%",TRUE
+"Table A1 (percent)","Political Affiliation: Somewhat Liberal","48%","48%",TRUE
+"Table A1 (percent)","Political Affiliation: Very Liberal","28%","28%",TRUE
+"Table A1 (percent)","Political Affiliation: Centrist","16%","16%",TRUE
+"Table A1 (percent)","Political Affiliation: Somewhat Conservative","6.1%","6.1%",TRUE
+"Table A1 (percent)","Political Affiliation: Very Conservative","1.8%","1.8%",TRUE
+"Table A1 (percent)","Political Affiliation: Preferred to Not Answer","","",TRUE
+"Table A2","M Attention to Media","2.73","2.73",TRUE
+"Table A2","M Frequency of Media Use","4.45","4.45",TRUE
+"Table A2","M Climate Anxiety","2.04","2.04",TRUE
+"Table A2","M Self-Efficacy","2.95","2.95",TRUE
+"Table A2","M Collective Efficacy","3.22","3.22",TRUE
+"Table A2","M Pro-environmental Behavioral Intentions","3.43","3.43",TRUE
+"Table A2","SD Attention to Media","0.94","0.94",TRUE
+"Table A2","SD Frequency of Media Use","1.73","1.72",FALSE
+"Table A2","SD Climate Anxiety","0.60","0.60",TRUE
+"Table A2","SD Self-Efficacy","1.05","1.05",TRUE
+"Table A2","SD Collective Efficacy","1.00","1.00",TRUE
+"Table A2","SD Pro-environmental Behavioral Intentions","0.82","0.82",TRUE
+"Table A2","r r(2,1)",".15","0.14",FALSE
+"Table A2","r r(3,1)",".52","0.52",TRUE
+"Table A2","r r(3,2)",".23","0.23",TRUE
+"Table A2","r r(4,1)",".30","0.30",TRUE
+"Table A2","r r(4,2)",".19","0.18",FALSE
+"Table A2","r r(4,3)",".26","0.26",TRUE
+"Table A2","r r(5,1)",".25","0.25",TRUE
+"Table A2","r r(5,2)",".10","0.10",TRUE
+"Table A2","r r(5,3)",".20","0.20",TRUE
+"Table A2","r r(5,4)",".72","0.72",TRUE
+"Table A2","r r(6,1)",".53","0.53",TRUE
+"Table A2","r r(6,2)",".15","0.15",TRUE
+"Table A2","r r(6,3)",".50","0.50",TRUE
+"Table A2","r r(6,4)",".40","0.40",TRUE
+"Table A2","r r(6,5)",".38","0.38",TRUE
+"Table A2","CI lower r(2,1)",".05","0.05",TRUE
+"Table A2","CI lower r(3,1)",".44","0.44",TRUE
+"Table A2","CI lower r(3,2)",".13","0.13",TRUE
+"Table A2","CI lower r(4,1)",".21","0.21",TRUE
+"Table A2","CI lower r(4,2)",".10","0.09",FALSE
+"Table A2","CI lower r(4,3)",".16","0.16",TRUE
+"Table A2","CI lower r(5,1)",".15","0.15",TRUE
+"Table A2","CI lower r(5,2)",".00","-0.00",TRUE
+"Table A2","CI lower r(5,3)",".10","0.10",TRUE
+"Table A2","CI lower r(5,4)",".67","0.67",TRUE
+"Table A2","CI lower r(6,1)",".46","0.46",TRUE
+"Table A2","CI lower r(6,2)",".05","0.06",FALSE
+"Table A2","CI lower r(6,3)",".42","0.42",TRUE
+"Table A2","CI lower r(6,4)",".31","0.31",TRUE
+"Table A2","CI lower r(6,5)",".29","0.29",TRUE
+"Table A2","CI upper r(2,1)",".24","0.24",TRUE
+"Table A2","CI upper r(3,1)",".59","0.59",TRUE
+"Table A2","CI upper r(3,2)",".32","0.32",TRUE
+"Table A2","CI upper r(4,1)",".39","0.39",TRUE
+"Table A2","CI upper r(4,2)",".29","0.28",FALSE
+"Table A2","CI upper r(4,3)",".35","0.35",TRUE
+"Table A2","CI upper r(5,1)",".34","0.34",TRUE
+"Table A2","CI upper r(5,2)",".20","0.19",FALSE
+"Table A2","CI upper r(5,3)",".29","0.29",TRUE
+"Table A2","CI upper r(5,4)",".76","0.76",TRUE
+"Table A2","CI upper r(6,1)",".60","0.60",TRUE
+"Table A2","CI upper r(6,2)",".25","0.25",TRUE
+"Table A2","CI upper r(6,3)",".57","0.57",TRUE
+"Table A2","CI upper r(6,4)",".48","0.48",TRUE
+"Table A2","CI upper r(6,5)",".46","0.46",TRUE
+"Tables A3-A5","A3 M1 (Intercept)","-0.03","-0.03",TRUE
+"Tables A3-A5","A3 M1 Frequency of Media Use","0.05","0.06",FALSE
+"Tables A3-A5","A3 M1 Attention to News","0.34","0.34",TRUE
+"Tables A3-A5","A3 M1 R2","0.333","0.335",FALSE
+"Tables A3-A5","A3 M1 R2 adjusted","0.330","0.332",FALSE
+"Tables A3-A5","A3 M1 Robust SE","0.458","0.487",FALSE
+"Tables A3-A5","A3 M2 (Intercept)","-0.92","-0.92",TRUE
+"Tables A3-A5","A3 M2 Frequency of Media Use","0.05","0.05",TRUE
+"Tables A3-A5","A3 M2 Attention to News","0.29","0.29",TRUE
+"Tables A3-A5","A3 M2 Political Affiliation","-0.09","-0.09",TRUE
+"Tables A3-A5","A3 M2 Education Levels","-0.11","-0.11",TRUE
+"Tables A3-A5","A3 M2 Age","0.05","0.05",TRUE
+"Tables A3-A5","A3 M2 Ethnicity (White = 1)","0.01","0.01",TRUE
+"Tables A3-A5","A3 M2 Gender (Female = 1)","0.20","0.20",TRUE
+"Tables A3-A5","A3 M2 R2","0.387","0.389",FALSE
+"Tables A3-A5","A3 M2 R2 adjusted","0.376","0.377",FALSE
+"Tables A3-A5","A3 M2 Robust SE","0.458","0.458",TRUE
+"Tables A3-A5","A4 M1 (Intercept)","0.16","0.16",TRUE
+"Tables A3-A5","A4 M1 Climate Anxiety","0.78","0.78",TRUE
+"Tables A3-A5","A4 M1 Climate Anxiety (Squared)","-0.36","-0.36",TRUE
+"Tables A3-A5","A4 M1 R2","0.299","0.299",TRUE
+"Tables A3-A5","A4 M1 R2 adjusted","0.295","0.295",TRUE
+"Tables A3-A5","A4 M1 Robust SE","0.681","0.682",FALSE
+"Tables A3-A5","A4 M2 (Intercept)","0.32","0.32",TRUE
+"Tables A3-A5","A4 M2 Climate Anxiety","0.61","0.61",TRUE
+"Tables A3-A5","A4 M2 Climate Anxiety (Squared)","-0.22","-0.22",TRUE
+"Tables A3-A5","A4 M2 Political Affiliation","-0.31","-0.31",TRUE
+"Tables A3-A5","A4 M2 Education Levels","-0.02","0.04",FALSE
+"Tables A3-A5","A4 M2 Age","0.04","-0.02",FALSE
+"Tables A3-A5","A4 M2 Ethnicity (White = 1)","0.09","0.09",TRUE
+"Tables A3-A5","A4 M2 Gender (Female = 1)","0.06","0.06",TRUE
+"Tables A3-A5","A4 M2 R2","0.402","0.402",TRUE
+"Tables A3-A5","A4 M2 R2 adjusted","0.391","0.391",TRUE
+"Tables A3-A5","A4 M2 Robust SE","0.633","0.633",TRUE
+"Tables A3-A5","A5 M1 (Intercept)","2.24","2.24",TRUE
+"Tables A3-A5","A5 M1 Self-Efficacy","0.20","0.20",TRUE
+"Tables A3-A5","A5 M1 Collective efficacy","0.19","0.19",TRUE
+"Tables A3-A5","A5 M1 R2","0.204","0.204",TRUE
+"Tables A3-A5","A5 M1 R2 adjusted","0.199","0.200",FALSE
+"Tables A3-A5","A5 M1 Robust SE","0.713","0.714",FALSE
+"Tables A3-A5","A5 M2 (Intercept)","3.25","3.25",TRUE
+"Tables A3-A5","A5 M2 Self-Efficacy","0.20","0.20",TRUE
+"Tables A3-A5","A5 M2 Collective efficacy","0.13","0.13",TRUE
+"Tables A3-A5","A5 M2 Political Affiliation","-0.36","-0.36",TRUE
+"Tables A3-A5","A5 M2 Education Levels","-0.00","-0.00",TRUE
+"Tables A3-A5","A5 M2 Age","-0.01","-0.01",TRUE
+"Tables A3-A5","A5 M2 Ethnicity (White = 1)","0.13","0.13",TRUE
+"Tables A3-A5","A5 M2 Gender Binary (Female = 1)","-0.00","-0.00",TRUE
+"Tables A3-A5","A5 M2 R2","0.369","0.369",TRUE
+"Tables A3-A5","A5 M2 R2 adjusted","0.358","0.358",TRUE
+"Tables A3-A5","A5 M2 Robust SE","0.644","0.645",FALSE
+"Supplement","Supplement Table 1 original M_freq","4.44","4.46",FALSE
+"Supplement","Supplement Table 1 original SD_freq","1.72","1.77",FALSE
+"Supplement","Supplement Table 1 imputed M_freq","4.46","4.45",FALSE
+"Supplement","Supplement Table 1 imputed SD_freq","1.76","1.72",FALSE
+"Supplement","Supplement Table 1 original M_anx","2.04","2.04",TRUE
+"Supplement","Supplement Table 1 original SD_anx","0.61","0.61",TRUE
+"Supplement","Supplement Table 1 imputed M_anx","2.04","2.04",TRUE
+"Supplement","Supplement Table 1 imputed SD_anx","0.60","0.60",TRUE
+"Supplement","Supplement Table 1 original M_se","2.95","2.95",TRUE
+"Supplement","Supplement Table 1 original SD_se","1.05","1.05",TRUE
+"Supplement","Supplement Table 1 imputed M_se","2.95","2.95",TRUE
+"Supplement","Supplement Table 1 imputed SD_se","1.05","1.05",TRUE
+"Supplement","Supplement Table 1 original M_ce","3.22","3.22",TRUE
+"Supplement","Supplement Table 1 original SD_ce","1.00","1.00",TRUE
+"Supplement","Supplement Table 1 imputed M_ce","3.22","3.22",TRUE
+"Supplement","Supplement Table 1 imputed SD_ce","1.00","1.00",TRUE
+"Supplement","Supplement Table 1 original M_peb","3.43","3.43",TRUE
+"Supplement","Supplement Table 1 original SD_peb","0.83","0.83",TRUE
+"Supplement","Supplement Table 1 imputed M_peb","3.43","3.43",TRUE
+"Supplement","Supplement Table 1 imputed SD_peb","0.82","0.82",TRUE
+"Supplement","Supplement regression (b / R2) original (Intercept)","1.32","1.34",FALSE
+"Supplement","Supplement regression (b / R2) original ce","0.15","0.15",TRUE
+"Supplement","Supplement regression (b / R2) original se","0.13","0.14",FALSE
+"Supplement","Supplement regression (b / R2) original anx","0.60","0.60",TRUE
+"Supplement","Supplement regression (b / R2) original R2",".355","0.356",FALSE
+"Supplement","Supplement regression (b / R2) imputed (Intercept)","1.37","1.41",FALSE
+"Supplement","Supplement regression (b / R2) imputed ce","0.14","0.14",TRUE
+"Supplement","Supplement regression (b / R2) imputed se","0.13","0.13",TRUE
+"Supplement","Supplement regression (b / R2) imputed anx","0.57","0.57",TRUE
+"Supplement","Supplement regression (b / R2) imputed R2",".341","0.341",TRUE
+"Supplement","Supplement regression (CI lower) original (Intercept)","0.89","1.04",FALSE
+"Supplement","Supplement regression (CI lower) original ce","0.05","0.05",TRUE
+"Supplement","Supplement regression (CI lower) original se","0.03","0.04",FALSE
+"Supplement","Supplement regression (CI lower) original anx","0.48","0.48",TRUE
+"Supplement","Supplement regression (CI lower) original R2",".28","0.28",TRUE
+"Supplement","Supplement regression (CI lower) imputed (Intercept)","0.96","1.11",FALSE
+"Supplement","Supplement regression (CI lower) imputed ce","0.05","0.05",TRUE
+"Supplement","Supplement regression (CI lower) imputed se","0.03","0.04",FALSE
+"Supplement","Supplement regression (CI lower) imputed anx","0.46","0.46",TRUE
+"Supplement","Supplement regression (CI lower) imputed R2",".26","0.27",FALSE
+"Supplement","Supplement regression (CI upper) original (Intercept)","1.76","1.63",FALSE
+"Supplement","Supplement regression (CI upper) original ce","0.25","0.24",FALSE
+"Supplement","Supplement regression (CI upper) original se","0.24","0.23",FALSE
+"Supplement","Supplement regression (CI upper) original anx","0.72","0.72",TRUE
+"Supplement","Supplement regression (CI upper) original R2",".42","0.42",TRUE
+"Supplement","Supplement regression (CI upper) imputed (Intercept)","1.79","1.70",FALSE
+"Supplement","Supplement regression (CI upper) imputed ce","0.24","0.24",TRUE
+"Supplement","Supplement regression (CI upper) imputed se","0.22","0.22",TRUE
+"Supplement","Supplement regression (CI upper) imputed anx","0.69","0.69",TRUE
+"Supplement","Supplement regression (CI upper) imputed R2",".40","0.40",TRUE

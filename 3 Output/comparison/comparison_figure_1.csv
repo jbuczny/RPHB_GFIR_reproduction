@@ -1,0 +1,6 @@
+"quantity","max_abs_deviation_ols","max_abs_deviation_lmrob"
+"curve",0.00410712826475801,0.0378875261161288
+"lower 95% limit",0.0052719460481776,0.0476446227855548
+"upper 95% limit",0.00573482567520134,0.0508555726178826
+"quadratic fitted to digitised curve: linear term",-0.00255535010622532,-0.0259296440979391
+"quadratic fitted to digitised curve: squared term",-0.00109935732588512,0.0195176536793435

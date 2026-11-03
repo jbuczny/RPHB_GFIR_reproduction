@@ -1,0 +1,52 @@
+table,model,term,label,value,stars
+A3,M1,(Intercept),(Intercept),-0.03,
+A3,M1,freq_c,Frequency of Media Use,0.05,**
+A3,M1,att_c,Attention to News,0.34,**
+A3,M1,R2,R2,0.333,
+A3,M1,adjR2,R2 adjusted,0.330,
+A3,M1,scale,Robust SE,0.458,
+A3,M2,(Intercept),(Intercept),-0.92,
+A3,M2,freq_c,Frequency of Media Use,0.05,**
+A3,M2,att_c,Attention to News,0.29,**
+A3,M2,pol_c,Political Affiliation,-0.09,**
+A3,M2,edu,Education Levels,-0.11,**
+A3,M2,age,Age,0.05,
+A3,M2,white,Ethnicity (White = 1),0.01,
+A3,M2,female,Gender (Female = 1),0.20,**
+A3,M2,R2,R2,0.387,
+A3,M2,adjR2,R2 adjusted,0.376,
+A3,M2,scale,Robust SE,0.458,
+A4,M1,(Intercept),(Intercept),0.16,**
+A4,M1,anx_c,Climate Anxiety,0.78,**
+A4,M1,I(anx_c^2),Climate Anxiety (Squared),-0.36,**
+A4,M1,R2,R2,0.299,
+A4,M1,adjR2,R2 adjusted,0.295,
+A4,M1,scale,Robust SE,0.681,
+A4,M2,(Intercept),(Intercept),0.32,
+A4,M2,anx_c,Climate Anxiety,0.61,**
+A4,M2,I(anx_c^2),Climate Anxiety (Squared),-0.22,*
+A4,M2,pol_c,Political Affiliation,-0.31,**
+A4,M2,edu,Education Levels,-0.02,
+A4,M2,age,Age,0.04,
+A4,M2,female,Gender (Female = 1),0.06,
+A4,M2,white,Ethnicity (White = 1),0.09,
+A4,M2,R2,R2,0.402,
+A4,M2,adjR2,R2 adjusted,0.391,
+A4,M2,scale,Robust SE,0.633,
+A5,M1,(Intercept),(Intercept),2.24,**
+A5,M1,se,Self-Efficacy,0.20,**
+A5,M1,ce,Collective efficacy,0.19,**
+A5,M1,R2,R2,0.204,
+A5,M1,adjR2,R2 adjusted,0.199,
+A5,M1,scale,Robust SE,0.713,
+A5,M2,(Intercept),(Intercept),3.25,**
+A5,M2,se,Self-Efficacy,0.20,**
+A5,M2,ce,Collective efficacy,0.13,**
+A5,M2,white,Ethnicity (White = 1),0.13,
+A5,M2,age,Age,-0.01,
+A5,M2,gender_code,Gender Binary (Female = 1),-0.00,
+A5,M2,edu,Education Levels,-0.00,
+A5,M2,pol,Political Affiliation,-0.36,**
+A5,M2,R2,R2,0.369,
+A5,M2,adjR2,R2 adjusted,0.358,
+A5,M2,scale,Robust SE,0.644,

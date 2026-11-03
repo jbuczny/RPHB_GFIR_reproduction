@@ -1,0 +1,51 @@
+"table","version","term","published","reproduced","reproduced_4dp","difference","match"
+"Supplement Table 1","original","M_freq","4.44","4.46",4.4633,0.0233,FALSE
+"Supplement Table 1","original","SD_freq","1.72","1.77",1.7652,0.0452,FALSE
+"Supplement Table 1","imputed","M_freq","4.46","4.45",4.4549,-0.0051,FALSE
+"Supplement Table 1","imputed","SD_freq","1.76","1.72",1.722,-0.038,FALSE
+"Supplement Table 1","original","M_anx","2.04","2.04",2.0414,0.0014,TRUE
+"Supplement Table 1","original","SD_anx","0.61","0.61",0.6053,-0.0047,TRUE
+"Supplement Table 1","imputed","M_anx","2.04","2.04",2.0414,0.0014,TRUE
+"Supplement Table 1","imputed","SD_anx","0.60","0.60",0.6007,7e-04,TRUE
+"Supplement Table 1","original","M_se","2.95","2.95",2.9525,0.0025,TRUE
+"Supplement Table 1","original","SD_se","1.05","1.05",1.0525,0.0025,TRUE
+"Supplement Table 1","imputed","M_se","2.95","2.95",2.9525,0.0025,TRUE
+"Supplement Table 1","imputed","SD_se","1.05","1.05",1.0499,-1e-04,TRUE
+"Supplement Table 1","original","M_ce","3.22","3.22",3.2234,0.0034,TRUE
+"Supplement Table 1","original","SD_ce","1.00","1.00",0.999,-0.001,TRUE
+"Supplement Table 1","imputed","M_ce","3.22","3.22",3.2234,0.0034,TRUE
+"Supplement Table 1","imputed","SD_ce","1.00","1.00",0.9952,-0.0048,TRUE
+"Supplement Table 1","original","M_peb","3.43","3.43",3.4276,-0.0024,TRUE
+"Supplement Table 1","original","SD_peb","0.83","0.83",0.8309,9e-04,TRUE
+"Supplement Table 1","imputed","M_peb","3.43","3.43",3.4276,-0.0024,TRUE
+"Supplement Table 1","imputed","SD_peb","0.82","0.82",0.8225,0.0025,TRUE
+"Supplement regression (b / R2)","original","(Intercept)","1.32","1.34",1.336,0.016,FALSE
+"Supplement regression (b / R2)","original","ce","0.15","0.15",0.1462,-0.0038,TRUE
+"Supplement regression (b / R2)","original","se","0.13","0.14",0.1352,0.0052,FALSE
+"Supplement regression (b / R2)","original","anx","0.60","0.60",0.5978,-0.0022,TRUE
+"Supplement regression (b / R2)","original","R2",".355","0.356",0.3558,8e-04,FALSE
+"Supplement regression (b / R2)","imputed","(Intercept)","1.37","1.41",1.4056,0.0356,FALSE
+"Supplement regression (b / R2)","imputed","ce","0.14","0.14",0.1447,0.0047,TRUE
+"Supplement regression (b / R2)","imputed","se","0.13","0.13",0.1302,2e-04,TRUE
+"Supplement regression (b / R2)","imputed","anx","0.57","0.57",0.5738,0.0038,TRUE
+"Supplement regression (b / R2)","imputed","R2",".341","0.341",0.3406,-4e-04,TRUE
+"Supplement regression (CI lower)","original","(Intercept)","0.89","1.04",1.037,0.147,FALSE
+"Supplement regression (CI lower)","original","ce","0.05","0.05",0.0475,-0.0025,TRUE
+"Supplement regression (CI lower)","original","se","0.03","0.04",0.0407,0.0107,FALSE
+"Supplement regression (CI lower)","original","anx","0.48","0.48",0.4805,5e-04,TRUE
+"Supplement regression (CI lower)","original","R2",".28","0.28",0.28,0,TRUE
+"Supplement regression (CI lower)","imputed","(Intercept)","0.96","1.11",1.1139,0.1539,FALSE
+"Supplement regression (CI lower)","imputed","ce","0.05","0.05",0.0493,-7e-04,TRUE
+"Supplement regression (CI lower)","imputed","se","0.03","0.04",0.0384,0.0084,FALSE
+"Supplement regression (CI lower)","imputed","anx","0.46","0.46",0.4598,-2e-04,TRUE
+"Supplement regression (CI lower)","imputed","R2",".26","0.27",0.27,0.01,FALSE
+"Supplement regression (CI upper)","original","(Intercept)","1.76","1.63",1.635,-0.125,FALSE
+"Supplement regression (CI upper)","original","ce","0.25","0.24",0.2448,-0.0052,FALSE
+"Supplement regression (CI upper)","original","se","0.24","0.23",0.2296,-0.0104,FALSE
+"Supplement regression (CI upper)","original","anx","0.72","0.72",0.7152,-0.0048,TRUE
+"Supplement regression (CI upper)","original","R2",".42","0.42",0.42,0,TRUE
+"Supplement regression (CI upper)","imputed","(Intercept)","1.79","1.70",1.6972,-0.0928,FALSE
+"Supplement regression (CI upper)","imputed","ce","0.24","0.24",0.2401,1e-04,TRUE
+"Supplement regression (CI upper)","imputed","se","0.22","0.22",0.2219,0.0019,TRUE
+"Supplement regression (CI upper)","imputed","anx","0.69","0.69",0.6878,-0.0022,TRUE
+"Supplement regression (CI upper)","imputed","R2",".40","0.40",0.4,0,TRUE

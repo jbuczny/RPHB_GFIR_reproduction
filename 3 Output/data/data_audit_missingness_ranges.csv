@@ -1,0 +1,14 @@
+"variable","n_missing","min","max","n_out_of_range"
+"edu",1,1,5,NA
+"age",0,18,27,NA
+"gender_code",0,1,6,NA
+"ethnicity_code",0,1,7,NA
+"pol",3,1,5,NA
+"att",1,1,5,0
+"freq",25,1.13333333333333,11.8666666666667,13
+"media_exposure",1,23,92,NA
+"anx",6,1,4.28571428571429,0
+"se",2,1,6.2,19
+"ce",3,1,5,0
+"valence",1,1,5,0
+"peb",8,1,5,0

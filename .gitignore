@@ -1,0 +1,26 @@
+# ---- Not part of the public repository ----------------------------------------
+/4 Report/
+/5 Final report/
+/GFIR.pdf
+/README_overall.md
+/reproduction_notes.docx
+
+# Source material is downloaded by "2 Code/download_sources.R", not stored
+/1 Source data/*
+!/1 Source data/README.md
+
+# Rendered previews of the READMEs (the .md files are kept)
+README.html
+
+# ---- R / RStudio -----------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# ---- OS and editor clutter ---------------------------------------------------------
+.DS_Store
+Icon?
+~$*
+*.tmp

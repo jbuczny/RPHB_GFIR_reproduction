@@ -1,0 +1,5 @@
+"location","statement","table_value","reproduced_table_model","reproduced_female_dummy_model"
+"Results H1, Model 2","attention beta = .24","A3: 0.29","0.29",""
+"Results H2, Model 2","R2 = .382","A5: 0.369","0.369","0.382"
+"Results H2, Model 2","SE = .636","A5: 0.644","0.645","0.636"
+"Results RQ1, Model 2","covariates: political affiliation, gender, age","A4 also includes education and ethnicity","Table version (5 covariates) reproduces",""

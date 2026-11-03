@@ -1,0 +1,70 @@
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.7.1
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Amsterdam
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods  
+[7] base     
+
+other attached packages:
+[1] ggplot2_4.0.3
+
+loaded via a namespace (and not attached):
+ [1] tidyselect_1.2.1        dplyr_1.2.1            
+ [3] farver_2.1.2            S7_0.2.2               
+ [5] fastmap_1.2.0           fontquiver_0.2.1       
+ [7] digest_0.6.39           estimability_2.0.0     
+ [9] lifecycle_1.0.5         survival_3.8-12        
+[11] magrittr_2.0.5          compiler_4.6.1         
+[13] rlang_1.3.0             tools_4.6.1            
+[15] data.table_1.18.6.1     knitr_1.52             
+[17] labeling_0.4.3          askpass_1.2.1          
+[19] xgboost_3.2.1.1         sp_2.2-4               
+[21] here_1.0.2              xml2_1.6.0             
+[23] RColorBrewer_1.1-3      withr_3.0.3            
+[25] purrr_1.2.2             effects_4.2-5          
+[27] datawizard_1.4.1        stats4_4.6.1           
+[29] nnet_7.3-21             grid_4.6.1             
+[31] gdtools_0.5.1           e1071_1.7-17           
+[33] colorspace_2.1-4        scales_1.4.0           
+[35] MASS_7.3-66             insight_1.6.0          
+[37] cli_3.6.6               survey_4.5             
+[39] rmarkdown_2.32          ragg_1.5.2             
+[41] reformulas_0.4.4        generics_0.1.4         
+[43] otel_0.2.0              rstudioapi_0.19.0      
+[45] robustbase_0.99-7       minqa_1.2.8            
+[47] DBI_1.3.0               proxy_0.4-29           
+[49] splines_4.6.1           MBESS_5.0.1            
+[51] mitools_2.7             vctrs_0.7.3            
+[53] boot_1.3-32             Matrix_1.7-6           
+[55] jsonlite_2.0.0          fontBitstreamVera_0.1.1
+[57] carData_3.0-6           patchwork_1.3.2        
+[59] systemfonts_1.3.2       vcd_1.4-14             
+[61] tidyr_1.3.2             glue_1.8.1             
+[63] nloptr_2.2.1            DEoptimR_1.2-2         
+[65] flextable_0.10.1        gtable_0.3.6           
+[67] ggeffects_2.3.2         apaTables_2.0.8        
+[69] lmtest_0.9-40           lme4_2.1-0             
+[71] tibble_3.3.1            pillar_1.11.1          
+[73] htmltools_0.5.9         openssl_2.4.2          
+[75] VIM_7.3.1               R6_2.6.1               
+[77] textshaping_1.0.5       Rdpack_2.6.6           
+[79] rprojroot_2.1.1         evaluate_1.0.5         
+[81] lattice_0.23-1          rbibutils_2.4.1        
+[83] backports_1.5.1         broom_1.0.13           
+[85] fontLiberation_0.1.0    class_7.3-24           
+[87] Rcpp_1.1.2              zip_3.0.2              
+[89] uuid_1.2-2              nlme_3.1-171           
+[91] laeken_0.5.3            ranger_0.18.0          
+[93] officer_0.7.6           xfun_0.61              
+[95] zoo_1.9-1               pkgconfig_2.0.3        
